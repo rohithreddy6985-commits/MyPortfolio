@@ -3,135 +3,142 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="G Rohith Reddy - Personal Developer Portfolio">
-    <title>Rohith Reddy | Portfolio</title>
+    <title>G Rohith Reddy | 3D Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-<header class="navbar">
-    <a href="#home" class="logo">Rohith<span>.</span></a>
-    <button id="menu-toggle" aria-label="Toggle menu">☰</button>
-    <nav id="nav-menu">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+    <div class="loader" id="loader">
+        <h1>ROHITH<span>.</span></h1>
+        <p>Entering my digital world...</p>
+    </div>
+
+    <nav>
+        <a href="#home" class="logo">ROHITH<span>.</span></a>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
     </nav>
-</header>
 
-<main>
-    <section class="hero section" id="home">
-        <div class="hero-content">
-            <p class="welcome">✦ Welcome to my portfolio</p>
-            <p class="eyebrow">HELLO, WORLD! I'M</p>
-            <h1>G Rohith<br><span class="gradient-text">Reddy.</span></h1>
-            <h2>I am a <span id="typing-text"></span></h2>
-            <p class="description">
-                I am passionate about programming, technology
-                and creating meaningful digital experiences.
-                Currently learning Python and Web Development.
-            </p>
-            <div class="hero-buttons">
-                <a href="#projects" class="primary-btn">Explore My Work ↗️</a>
-                <a href="#contact" class="secondary-btn">Contact Me</a>
+    <main>
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+                <p class="tag">WELCOME TO MY UNIVERSE</p>
+
+                <h1>
+                    I'M <span>ROHITH</span><br>
+                    <span class="outline">REDDY.</span>
+                </h1>
+
+                <h2>I'm a <span id="typing"></span></h2>
+
+                <p class="description">
+                    First-year Computer Science student specializing in
+                    Artificial Intelligence and Machine Learning.
+                    I love building creative digital experiences.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary">Explore My Work ↗️</a>
+                    <a href="#contact" class="btn secondary">Contact Me</a>
+                </div>
             </div>
 
-            <div class="social-links">
-                <a href="https://github.com/rohithreddy6985-commits"
-                    target="_blank" rel="noopener noreferrer">GitHub</a>
-
-                <a href="https://www.linkedin.com/in/rohith-reddy"
-                   target="_blank" rel="noopener noreferrer">
-                   Linkedin
-                </a>
+            <div class="scene">
+                <canvas id="three-canvas"></canvas>
+                <div class="circle-label">CREATIVE DEVELOPER • 2026</div>
             </div>
-        </div>
 
-        <div class="profile-card">
-            <img src="profile.jpg" alt="G Rohith Reddy" class="avatar">
-            <h3>G Rohith Reddy</h3>
-            <p>Future Software Developer</p>
-            <div class="tags">
-                <span>Python</span>
-                <span>HTML</span>
-                <span>CSS</span>
+            <div class="scroll-text">SCROLL TO EXPLORE ↓</div>
+        </section>
+
+        <section class="about section" id="about">
+            <p class="tag">01 / ABOUT ME</p>
+            <h2>Turning ideas into <span>digital reality.</span></h2>
+
+            <div class="about-card">
+                <div class="about-number">01</div>
+                <div>
+                    <h3>Who am I?</h3>
+                    <p>
+                        I'm G Rohith Reddy, a Computer Science student
+                        at Guru Nanak University, specializing in AI & ML.
+                        I'm passionate about programming, web development,
+                        technology and learning new things.
+                    </p>
+                </div>
             </div>
-            <p class="profile-note">Learning today. Building tomorrow.</p>
-        </div>
-    </section>
+        </section>
 
-    <section class="section" id="about">
-        <p class="section-label">GET TO KNOW ME</p>
-        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
-        <div class="info-card">
-            Hello! I'm G Rohith Reddy, a student interested in
-            programming, technology and software development.
-            I enjoy learning new concepts, solving problems and
-            building creative projects. My current focus is
-            improving my Python and web development skills.
-        </div>
-    </section>
+        <section class="skills section" id="skills">
+            <p class="tag">02 / MY SKILLS</p>
+            <h2>My creative <span>toolkit.</span></h2>
 
-    <section class="section" id="skills">
-        <p class="section-label">WHAT I AM LEARNING</p>
-        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
-        <div class="grid">
-            <article class="info-card skill-card">
-                <span>🐍</span><h3>Python</h3>
-                <p>Programming and OOP</p>
-            </article>
-            <article class="info-card skill-card">
-                <span>🌐</span><h3>HTML</h3>
-                <p>Website structure</p>
-            </article>
-            <article class="info-card skill-card">
-                <span>🎨</span><h3>CSS</h3>
-                <p>Website design</p>
-            </article>
-            <article class="info-card skill-card">
-                <span>⚡</span><h3>JavaScript</h3>
-                <p>Interactive websites</p>
-            </article>
-        </div>
-    </section>
+            <div class="skill-grid">
+                <div class="skill-card">01 <h3>Python</h3><p>Programming</p></div>
+                <div class="skill-card">02 <h3>HTML</h3><p>Web Structure</p></div>
+                <div class="skill-card">03 <h3>CSS</h3><p>Web Design</p></div>
+                <div class="skill-card">04 <h3>JavaScript</h3><p>Interactivity</p></div>
+                <div class="skill-card">05 <h3>Git</h3><p>Version Control</p></div>
+                <div class="skill-card">06 <h3>GitHub</h3><p>Development</p></div>
+            </div>
+        </section>
 
-    <section class="section" id="projects">
-        <p class="section-label">MY WORK</p>
-        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
-        <div class="grid project-grid">
-            <article class="info-card">
-                <span class="project-number">PROJECT 01</span>
-                <h3>Personal Portfolio</h3>
-                <p>A personal website created using HTML, CSS and JavaScript.</p>
-                <span class="tech">HTML · CSS · JavaScript</span>
-            </article>
-            <article class="info-card">
-                <span class="project-number">PROJECT 02</span>
-                <h3>Python Practice</h3>
-                <p>Programming exercises and concepts I learn while studying Python.</p>
-                <span class="tech">Python · OOP</span>
-            </article>
-        </div>
-    </section>
+        <section class="projects section" id="projects">
+            <p class="tag">03 / MY PROJECTS</p>
+            <h2>Things I've <span>created.</span></h2>
 
-    <section class="section contact" id="contact">
-        <p class="section-label">LET'S CONNECT</p>
-        <h2 class="section-title">Let's build something <span class="gradient-text">great.</span></h2>
-        <p>Thank you for visiting my portfolio!</p>
-        <a class="primary-btn"
-           href="https://github.com/rohithreddy6985-commits"
-           target="_blank" rel="noopener noreferrer">
-            Visit My GitHub ↗️
-        </a>
-    </section>
-</main>
+            <div class="project-grid">
+                <article class="project-card">
+                    <span>PROJECT 01</span>
+                    <h3>Personal Portfolio</h3>
+                    <p>A creative 3D portfolio showcasing my skills and journey.</p>
+                    <div class="project-tech">HTML · CSS · JavaScript · Three.js</div>
+                </article>
 
-<footer>
-    ©️ 2026 G Rohith Reddy. Built with passion and code.
-</footer>
+                <article class="project-card">
+                    <span>PROJECT 02</span>
+                    <h3>MeetMindAI</h3>
+                    <p>An AI-focused project exploring smarter digital experiences.</p>
+                    <div class="project-tech">AI · Creative Technology</div>
+                </article>
 
-<script src="script.js"></script>
+                <article class="project-card">
+                    <span>PROJECT 03</span>
+                    <h3>Food Menu Website</h3>
+                    <p>An interactive food menu with search and filtering features.</p>
+                    <div class="project-tech">HTML · CSS · JavaScript</div>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact section" id="contact">
+            <p class="tag">04 / CONTACT</p>
+            <h2>Let's create something <span>amazing.</span></h2>
+            <p>Have an idea or want to connect? Let's talk!</p>
+
+            <a class="btn primary"
+               href="mailto:rohithreddy68885@gmail.com">
+                Say Hello ↗️
+            </a>
+
+            <a class="social-link"
+               href="https://www.linkedin.com/in/rohith-reddy"
+               target="_blank">LinkedIn ↗️</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>©️ 2026 G Rohith Reddy. Crafted with creativity.</p>
+    </footer>
+
+    <script type="module" src="script.js"></script>
 </body>
 </html>
